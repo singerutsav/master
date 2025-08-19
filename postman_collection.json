@@ -1,0 +1,17 @@
+{
+  "info": {"name": "RailMall API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {
+      "name": "getJourneyByPNR",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{functionsHost}}/getJourneyByPNR?pnr=1234567890",
+          "host": ["{{functionsHost}}"],
+          "path": ["getJourneyByPNR"],
+          "query": [{"key": "pnr", "value": "1234567890"}]
+        }
+      }
+    }
+  ]
+}

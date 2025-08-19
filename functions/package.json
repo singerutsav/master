@@ -1,0 +1,19 @@
+{
+  "name": "railmall-functions",
+  "version": "0.1.0",
+  "private": true,
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc",
+    "serve": "firebase emulators:start",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.1",
+    "firebase-functions": "^4.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.1.3",
+    "vitest": "^0.34.1"
+  }
+}
