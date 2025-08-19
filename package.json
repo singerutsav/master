@@ -1,0 +1,8 @@
+{
+  "name": "railmall-monorepo",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*", "functions", "tools"],
+  "scripts": {
+    "test": "echo 'run tests in workspaces' && exit 0"
+  }
+}
